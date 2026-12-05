@@ -1,0 +1,61 @@
+﻿<ContentPage
+    x:Class="Calculadora.MainPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    BackgroundColor="Black">
+    <Grid
+        x:Name="CalculatorGrid"
+        Padding="12"
+        ColumnDefinitions="*,*,*,*"
+        ColumnSpacing="8"
+        RowDefinitions="2*,*,*,*,*,*"
+        RowSpacing="8">
+        <VerticalStackLayout
+            Grid.Row="0"
+            Grid.ColumnSpan="4"
+            HorizontalOptions="Fill"
+            VerticalOptions="End"
+            Spacing="4">
+            <Label
+                x:Name="OperationLabel"
+                FontSize="22"
+                HorizontalTextAlignment="End"
+                LineBreakMode="TailTruncation"
+                MaxLines="1"
+                TextColor="#BDBDBD" />
+            <Label
+                x:Name="ResultLabel"
+                FontSize="54"
+                HorizontalTextAlignment="End"
+                LineBreakMode="TailTruncation"
+                MaxLines="1"
+                Text="0"
+                TextColor="White" />
+        </VerticalStackLayout>
+
+        <Button x:Name="BackspaceButton" Grid.Row="1" Text="⌫" BackgroundColor="#A5A5A5" TextColor="Black" Clicked="OnCalculatorButtonClicked" />
+        <Button x:Name="ClearButton" Grid.Row="1" Grid.Column="1" Text="AC" BackgroundColor="#A5A5A5" TextColor="Black" Clicked="OnCalculatorButtonClicked" />
+        <Button x:Name="PercentButton" Grid.Row="1" Grid.Column="2" Text="%" BackgroundColor="#A5A5A5" TextColor="Black" Clicked="OnCalculatorButtonClicked" />
+        <Button x:Name="DivideButton" Grid.Row="1" Grid.Column="3" Text="÷" BackgroundColor="#FF9500" TextColor="White" Clicked="OnCalculatorButtonClicked" />
+
+        <Button x:Name="SevenButton" Grid.Row="2" Text="7" BackgroundColor="#333333" TextColor="White" Clicked="OnCalculatorButtonClicked" />
+        <Button x:Name="EightButton" Grid.Row="2" Grid.Column="1" Text="8" BackgroundColor="#333333" TextColor="White" Clicked="OnCalculatorButtonClicked" />
+        <Button x:Name="NineButton" Grid.Row="2" Grid.Column="2" Text="9" BackgroundColor="#333333" TextColor="White" Clicked="OnCalculatorButtonClicked" />
+        <Button x:Name="MultiplyButton" Grid.Row="2" Grid.Column="3" Text="×" BackgroundColor="#FF9500" TextColor="White" Clicked="OnCalculatorButtonClicked" />
+
+        <Button x:Name="FourButton" Grid.Row="3" Text="4" BackgroundColor="#333333" TextColor="White" Clicked="OnCalculatorButtonClicked" />
+        <Button x:Name="FiveButton" Grid.Row="3" Grid.Column="1" Text="5" BackgroundColor="#333333" TextColor="White" Clicked="OnCalculatorButtonClicked" />
+        <Button x:Name="SixButton" Grid.Row="3" Grid.Column="2" Text="6" BackgroundColor="#333333" TextColor="White" Clicked="OnCalculatorButtonClicked" />
+        <Button x:Name="SubtractButton" Grid.Row="3" Grid.Column="3" Text="−" BackgroundColor="#FF9500" TextColor="White" Clicked="OnCalculatorButtonClicked" />
+
+        <Button x:Name="OneButton" Grid.Row="4" Text="1" BackgroundColor="#333333" TextColor="White" Clicked="OnCalculatorButtonClicked" />
+        <Button x:Name="TwoButton" Grid.Row="4" Grid.Column="1" Text="2" BackgroundColor="#333333" TextColor="White" Clicked="OnCalculatorButtonClicked" />
+        <Button x:Name="ThreeButton" Grid.Row="4" Grid.Column="2" Text="3" BackgroundColor="#333333" TextColor="White" Clicked="OnCalculatorButtonClicked" />
+        <Button x:Name="AddButton" Grid.Row="4" Grid.Column="3" Text="+" BackgroundColor="#FF9500" TextColor="White" Clicked="OnCalculatorButtonClicked" />
+
+        <Button x:Name="SignButton" Grid.Row="5" Text="+/−" BackgroundColor="#A5A5A5" TextColor="Black" Clicked="OnCalculatorButtonClicked" />
+        <Button x:Name="ZeroButton" Grid.Row="5" Grid.Column="1" Text="0" BackgroundColor="#333333" TextColor="White" Clicked="OnCalculatorButtonClicked" />
+        <Button x:Name="DecimalButton" Grid.Row="5" Grid.Column="2" Text="," BackgroundColor="#333333" TextColor="White" Clicked="OnCalculatorButtonClicked" />
+        <Button x:Name="EqualsButton" Grid.Row="5" Grid.Column="3" Text="=" BackgroundColor="#FF9500" TextColor="White" Clicked="OnCalculatorButtonClicked" />
+    </Grid>
+</ContentPage>
